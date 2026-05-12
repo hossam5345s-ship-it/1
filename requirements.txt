@@ -1,0 +1,3 @@
+python-telegram-bot
+certify
+worker: python hajk.py
